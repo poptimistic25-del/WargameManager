@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ResourceAccessor.Infrastucture.Contracts\ResourceAccessor.Infrastucture.Contracts.csproj" />
+  </ItemGroup>
+
 </Project>

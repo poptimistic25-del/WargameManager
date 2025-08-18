@@ -7,4 +7,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ResourceAccessor.Application.Contracts\ResourceAccessor.Application.Contracts.csproj" />
+    <ProjectReference Include="..\ResourceAccessor.Application.Entities\ResourceAccessor.Application.Entities.csproj" />
+    <ProjectReference Include="..\ResourceAccessor.Application.Services\ResourceAccessor.Application.Services.csproj" />
+    <ProjectReference Include="..\ResourceAccessor.Infrastucture.Contracts\ResourceAccessor.Infrastucture.Contracts.csproj" />
+    <ProjectReference Include="..\ResourceAccessor.Infrastucture.Factories\ResourceAccessor.Infrastucture.Factories.csproj" />
+    <ProjectReference Include="..\ResourceAccessor.Infrastucture.Provides\ResourceAccessor.Infrastucture.Provides.csproj" />
+  </ItemGroup>
+
 </Project>
