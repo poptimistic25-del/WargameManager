@@ -1,0 +1,106 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ResoureManager/1.0.0": {
+        "dependencies": {
+          "Translation.Logics": "1.0.0",
+          "Translations.Entities": "1.0.0"
+        },
+        "runtime": {
+          "ResoureManager.dll": {}
+        }
+      },
+      "Translation.Interfaces/1.0.0": {
+        "dependencies": {
+          "Translations.Entities": "1.0.0"
+        },
+        "runtime": {
+          "Translation.Interfaces.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Translation.Logics/1.0.0": {
+        "dependencies": {
+          "Translation.Interfaces": "1.0.0",
+          "Translations.Interfaces": "1.0.0",
+          "Translations.Repositories": "1.0.0"
+        },
+        "runtime": {
+          "Translation.Logics.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Translations.Entities/1.0.0": {
+        "runtime": {
+          "Translations.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Translations.Interfaces/1.0.0": {
+        "dependencies": {
+          "Translations.Entities": "1.0.0"
+        },
+        "runtime": {
+          "Translations.Interfaces.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Translations.Repositories/1.0.0": {
+        "dependencies": {
+          "Translation.Interfaces": "1.0.0"
+        },
+        "runtime": {
+          "Translations.Repositories.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ResoureManager/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Translation.Interfaces/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Translation.Logics/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Translations.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Translations.Interfaces/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Translations.Repositories/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\bin\Debug\net8.0\Translations.Repositories.deps.json
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\bin\Debug\net8.0\Translations.Repositories.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\bin\Debug\net8.0\Translations.Repositories.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\bin\Debug\net8.0\Translation.Interfaces.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\bin\Debug\net8.0\Translations.Entities.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\bin\Debug\net8.0\Translation.Interfaces.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\bin\Debug\net8.0\Translations.Entities.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\Translations.Repositories.csproj.AssemblyReference.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\Translations.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\Translations.Repositories.AssemblyInfoInputs.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\Translations.Repositories.AssemblyInfo.cs
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\Translations.Repositories.csproj.CoreCompileInputs.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\Translat.AD117C38.Up2Date
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\Translations.Repositories.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\refint\Translations.Repositories.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\Translations.Repositories.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Ropositories\obj\Debug\net8.0\ref\Translations.Repositories.dll

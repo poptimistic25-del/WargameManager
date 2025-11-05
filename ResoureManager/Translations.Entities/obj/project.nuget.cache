@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "+x4vVunhOJ4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Alisa\\Desktop\\Занятия\\ResoureManager\\Translations.Entities\\Translations.Entities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alisa\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.18\\microsoft.windowsdesktop.app.ref.8.0.18.nupkg.sha512",
+    "C:\\Users\\Alisa\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.18\\microsoft.netcore.app.ref.8.0.18.nupkg.sha512",
+    "C:\\Users\\Alisa\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.18\\microsoft.aspnetcore.app.ref.8.0.18.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,11 @@
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\bin\Debug\net8.0\Translations.Entities.deps.json
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\bin\Debug\net8.0\Translations.Entities.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\bin\Debug\net8.0\Translations.Entities.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\obj\Debug\net8.0\Translations.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\obj\Debug\net8.0\Translations.Entities.AssemblyInfoInputs.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\obj\Debug\net8.0\Translations.Entities.AssemblyInfo.cs
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\obj\Debug\net8.0\Translations.Entities.csproj.CoreCompileInputs.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\obj\Debug\net8.0\Translations.Entities.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\obj\Debug\net8.0\refint\Translations.Entities.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\obj\Debug\net8.0\Translations.Entities.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Entities\obj\Debug\net8.0\ref\Translations.Entities.dll

@@ -1,0 +1,15 @@
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\bin\Debug\net8.0\Translation.Interfaces.deps.json
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\bin\Debug\net8.0\Translation.Interfaces.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\bin\Debug\net8.0\Translation.Interfaces.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\bin\Debug\net8.0\Translations.Entities.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\bin\Debug\net8.0\Translations.Entities.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\Translation.Interfaces.csproj.AssemblyReference.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\Translation.Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\Translation.Interfaces.AssemblyInfoInputs.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\Translation.Interfaces.AssemblyInfo.cs
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\Translation.Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\Translat.A0F49607.Up2Date
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\Translation.Interfaces.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\refint\Translation.Interfaces.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\Translation.Interfaces.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translation.Interfaces\obj\Debug\net8.0\ref\Translation.Interfaces.dll

@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Translation.Interfaces\Translation.Interfaces.csproj" />
+    <ProjectReference Include="..\Translations.Interfaces.Logic\Translations.Interfaces\Translations.Interfaces.csproj" />
+    <ProjectReference Include="..\Translations.Ropositories\Translations.Repositories.csproj" />
+  </ItemGroup>
+
+</Project>

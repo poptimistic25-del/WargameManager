@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Translation.Logics\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\obj\\Debug\\net8.0\\Translation.Logics.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Translation.Logics\\obj\\Debug\\net8.0\\Translation.Logics.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7CB0C1-FEFB-42F4-AFB2-54C035B71867}|Translation.Logics\\Translation.Logics.csproj|c:\\users\\alisa\\desktop\\\u0437\u0430\u043D\u044F\u0442\u0438\u044F\\resouremanager\\translation.logics\\translationlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7CB0C1-FEFB-42F4-AFB2-54C035B71867}|Translation.Logics\\Translation.Logics.csproj|solutionrelative:translation.logics\\translationlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1FD5D7-5F40-4A1C-834C-AC50A04F4F09}|Translation.Interfaces\\Translation.Interfaces.csproj|c:\\users\\alisa\\desktop\\\u0437\u0430\u043D\u044F\u0442\u0438\u044F\\resouremanager\\translation.interfaces\\iclassifierrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1FD5D7-5F40-4A1C-834C-AC50A04F4F09}|Translation.Interfaces\\Translation.Interfaces.csproj|solutionrelative:translation.interfaces\\iclassifierrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C339A73D-03A6-4984-9255-91654375430E}|ResoureManager\\ResoureManager.csproj|c:\\users\\alisa\\desktop\\\u0437\u0430\u043D\u044F\u0442\u0438\u044F\\resouremanager\\resouremanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C339A73D-03A6-4984-9255-91654375430E}|ResoureManager\\ResoureManager.csproj|solutionrelative:resouremanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C32FE1B4-6B03-42BD-9753-4CDF06E70C07}|Translations.Entities\\Translations.Entities.csproj|c:\\users\\alisa\\desktop\\\u0437\u0430\u043D\u044F\u0442\u0438\u044F\\resouremanager\\translations.entities\\translationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C32FE1B4-6B03-42BD-9753-4CDF06E70C07}|Translations.Entities\\Translations.Entities.csproj|solutionrelative:translations.entities\\translationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{086C33C5-5A97-42FB-B7D2-648D910F2575}|Translations.Ropositories\\Translations.Repositories.csproj|c:\\users\\alisa\\desktop\\\u0437\u0430\u043D\u044F\u0442\u0438\u044F\\resouremanager\\translations.ropositories\\translationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{086C33C5-5A97-42FB-B7D2-648D910F2575}|Translations.Ropositories\\Translations.Repositories.csproj|solutionrelative:translations.ropositories\\translationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7CB0C1-FEFB-42F4-AFB2-54C035B71867}|Translation.Logics\\Translation.Logics.csproj|c:\\users\\alisa\\desktop\\\u0437\u0430\u043D\u044F\u0442\u0438\u044F\\resouremanager\\translation.logics\\translation.logics.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2F7CB0C1-FEFB-42F4-AFB2-54C035B71867}|Translation.Logics\\Translation.Logics.csproj|solutionrelative:translation.logics\\translation.logics.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B10BBC5-D2F9-47F3-9704-1C4F9BB4CCF2}|Translations.Interfaces.Logic\\Translations.Interfaces\\Translations.Interfaces.csproj|c:\\users\\alisa\\desktop\\\u0437\u0430\u043D\u044F\u0442\u0438\u044F\\resouremanager\\translations.interfaces.logic\\translations.interfaces\\itranslationlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B10BBC5-D2F9-47F3-9704-1C4F9BB4CCF2}|Translations.Interfaces.Logic\\Translations.Interfaces\\Translations.Interfaces.csproj|solutionrelative:translations.interfaces.logic\\translations.interfaces\\itranslationlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C32FE1B4-6B03-42BD-9753-4CDF06E70C07}|Translations.Entities\\Translations.Entities.csproj|c:\\users\\alisa\\desktop\\\u0437\u0430\u043D\u044F\u0442\u0438\u044F\\resouremanager\\translations.entities\\classifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C32FE1B4-6B03-42BD-9753-4CDF06E70C07}|Translations.Entities\\Translations.Entities.csproj|solutionrelative:translations.entities\\classifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Translation.Logics.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\obj\\Debug\\net8.0\\Translation.Logics.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Translation.Logics\\obj\\Debug\\net8.0\\Translation.Logics.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\obj\\Debug\\net8.0\\Translation.Logics.AssemblyInfo.cs",
+              "RelativeToolTip": "Translation.Logics\\obj\\Debug\\net8.0\\Translation.Logics.AssemblyInfo.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:57:39.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeDocumentMoniker": "Translation.Logics\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeToolTip": "Translation.Logics\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:57:13.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Translation.Logics",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\Translation.Logics.csproj",
+              "RelativeDocumentMoniker": "Translation.Logics\\Translation.Logics.csproj",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\Translation.Logics.csproj",
+              "RelativeToolTip": "Translation.Logics\\Translation.Logics.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T14:11:33.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITranslationLogic.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translations.Interfaces.Logic\\Translations.Interfaces\\ITranslationLogic.cs",
+              "RelativeDocumentMoniker": "Translations.Interfaces.Logic\\Translations.Interfaces\\ITranslationLogic.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translations.Interfaces.Logic\\Translations.Interfaces\\ITranslationLogic.cs",
+              "RelativeToolTip": "Translations.Interfaces.Logic\\Translations.Interfaces\\ITranslationLogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:13:15.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TranslationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translations.Ropositories\\TranslationRepository.cs",
+              "RelativeDocumentMoniker": "Translations.Ropositories\\TranslationRepository.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translations.Ropositories\\TranslationRepository.cs",
+              "RelativeToolTip": "Translations.Ropositories\\TranslationRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:01:56.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TranslationLogic.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\TranslationLogic.cs",
+              "RelativeDocumentMoniker": "Translation.Logics\\TranslationLogic.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Logics\\TranslationLogic.cs",
+              "RelativeToolTip": "Translation.Logics\\TranslationLogic.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAMwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:00:23.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IClassifierRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Interfaces\\IClassifierRepository.cs",
+              "RelativeDocumentMoniker": "Translation.Interfaces\\IClassifierRepository.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translation.Interfaces\\IClassifierRepository.cs",
+              "RelativeToolTip": "Translation.Interfaces\\IClassifierRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:48:03.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Classifier.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translations.Entities\\Classifier.cs",
+              "RelativeDocumentMoniker": "Translations.Entities\\Classifier.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translations.Entities\\Classifier.cs",
+              "RelativeToolTip": "Translations.Entities\\Classifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:25:43.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TranslationItem.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translations.Entities\\TranslationItem.cs",
+              "RelativeDocumentMoniker": "Translations.Entities\\TranslationItem.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\Translations.Entities\\TranslationItem.cs",
+              "RelativeToolTip": "Translations.Entities\\TranslationItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:16:06.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\ResoureManager\\Program.cs",
+              "RelativeDocumentMoniker": "ResoureManager\\Program.cs",
+              "ToolTip": "C:\\Users\\Alisa\\Desktop\\\u0417\u0430\u043D\u044F\u0442\u0438\u044F\\ResoureManager\\ResoureManager\\Program.cs",
+              "RelativeToolTip": "ResoureManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:14:32.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

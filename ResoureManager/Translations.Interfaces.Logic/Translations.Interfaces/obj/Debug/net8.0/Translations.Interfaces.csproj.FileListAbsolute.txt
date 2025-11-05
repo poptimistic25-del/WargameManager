@@ -1,0 +1,15 @@
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\bin\Debug\net8.0\Translations.Interfaces.deps.json
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\bin\Debug\net8.0\Translations.Interfaces.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\bin\Debug\net8.0\Translations.Interfaces.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\bin\Debug\net8.0\Translations.Entities.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\bin\Debug\net8.0\Translations.Entities.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\Translations.Interfaces.csproj.AssemblyReference.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\Translations.Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\Translations.Interfaces.AssemblyInfoInputs.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\Translations.Interfaces.AssemblyInfo.cs
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\Translations.Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\Translat.19F6968F.Up2Date
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\Translations.Interfaces.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\refint\Translations.Interfaces.dll
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\Translations.Interfaces.pdb
+C:\Users\Alisa\Desktop\Занятия\ResoureManager\Translations.Interfaces.Logic\Translations.Interfaces\obj\Debug\net8.0\ref\Translations.Interfaces.dll
